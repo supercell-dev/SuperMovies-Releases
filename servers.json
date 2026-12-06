@@ -1,24 +1,28 @@
 {
-  "version": 1,
+  "version": 2,
   "movies": [
     { "name": "Server 1", "url": "https://vidnest.fun/movie/{tmdb}", "requires": "tmdb" },
     { "name": "Server 2", "url": "https://vidfast.pro/movie/{imdb}", "requires": "imdb" },
     { "name": "Server 3", "url": "https://vidrock.net/movie/{tmdb}", "requires": "tmdb" },
-    { "name": "Server 4", "url": "https://vidsrc.su/embed/movie/{tmdb}", "requires": "tmdb" },
-    { "name": "Server 5", "url": "https://vidora.su/movie/{tmdb}", "requires": "tmdb" },
-    { "name": "Server 6", "url": "https://vidsrc.rip/embed/movie/{tmdb}", "requires": "tmdb" },
-    { "name": "Server 7", "url": "https://vidlink.pro/movie/{tmdb}", "requires": "tmdb" },
-    { "name": "Server 8", "url": "https://vidsrc.pm/embed/movie/{imdb}", "requires": "imdb" }
+    { "name": "Server 4", "url": "https://autoembed.co/movie/tmdb/{tmdb}", "requires": "tmdb" },
+    { "name": "Server 5", "url": "https://vidsrc.net/embed/movie/{imdb}", "requires": "imdb" },
+    { "name": "Server 6", "url": "https://vidbinge.dev/embed/movie/{tmdb}", "requires": "tmdb" },
+    { "name": "Server 7", "url": "https://vidsrc.su/embed/movie/{tmdb}", "requires": "tmdb" },
+    { "name": "Server 8", "url": "https://vidora.su/movie/{tmdb}", "requires": "tmdb" },
+    { "name": "Server 9", "url": "https://vidlink.pro/movie/{tmdb}", "requires": "tmdb" },
+    { "name": "Server 10", "url": "https://vidsrc.pm/embed/movie/{imdb}", "requires": "imdb" }
   ],
   "tv": [
     { "name": "Server 1", "url": "https://vidnest.fun/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
     { "name": "Server 2", "url": "https://vidfast.pro/tv/{imdb}/{season}/{episode}", "requires": "imdb" },
     { "name": "Server 3", "url": "https://vidrock.net/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
-    { "name": "Server 4", "url": "https://vidsrc.su/embed/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
-    { "name": "Server 5", "url": "https://vidora.su/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
-    { "name": "Server 6", "url": "https://vidsrc.rip/embed/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
-    { "name": "Server 7", "url": "https://vidlink.pro/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
-    { "name": "Server 8", "url": "https://vidsrc.pm/embed/tv/{imdb}/{season}/{episode}", "requires": "imdb" }
+    { "name": "Server 4", "url": "https://autoembed.co/tv/tmdb/{tmdb}-{season}-{episode}", "requires": "tmdb" },
+    { "name": "Server 5", "url": "https://vidsrc.net/embed/tv/{imdb}/{season}-{episode}", "requires": "imdb" },
+    { "name": "Server 6", "url": "https://vidbinge.dev/embed/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
+    { "name": "Server 7", "url": "https://vidsrc.su/embed/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
+    { "name": "Server 8", "url": "https://vidora.su/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
+    { "name": "Server 9", "url": "https://vidlink.pro/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
+    { "name": "Server 10", "url": "https://vidsrc.pm/embed/tv/{imdb}/{season}/{episode}", "requires": "imdb" }
   ],
   "anime": [
     { "name": "Anime 1 ({AUDIO})", "url": "https://vidnest.fun/anime/{anilist}/{episode}/{audio}", "requires": "anilist" },
@@ -28,6 +32,8 @@
     { "name": "Anime 5 ({ALTAUDIO})", "url": "https://vidlink.pro/anime/{mal}/{episode}/{altAudio}", "requires": "mal" },
     { "name": "Server 6", "url": "https://vidnest.fun/tv/{tmdb}/{tvSeason}/{tvEpisode}", "requires": "tmdb" },
     { "name": "Server 7", "url": "https://vidfast.pro/tv/{imdb}/{tvSeason}/{tvEpisode}", "requires": "imdb" },
-    { "name": "Server 8", "url": "https://vidrock.net/tv/{tmdb}/{tvSeason}/{tvEpisode}", "requires": "tmdb" }
+    { "name": "Server 8", "url": "https://autoembed.co/tv/tmdb/{tmdb}-{tvSeason}-{tvEpisode}", "requires": "tmdb" },
+    { "name": "Server 9", "url": "https://vidrock.net/tv/{tmdb}/{tvSeason}/{tvEpisode}", "requires": "tmdb" },
+    { "name": "Server 10", "url": "https://vidsrc.net/embed/tv/{imdb}/{tvSeason}-{tvEpisode}", "requires": "imdb" }
   ]
 }
