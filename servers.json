@@ -1,43 +1,199 @@
 {
-  "version": 3,
-  "movies": [
-    { "name": "Server 1", "url": "https://vidnest.fun/movie/{tmdb}", "requires": "tmdb" },
-    { "name": "Server 2", "url": "https://vidfast.pro/movie/{imdb}", "requires": "imdb" },
-    { "name": "Server 3", "url": "https://111movies.net/movie/{tmdb}", "requires": "tmdb" },
-    { "name": "Server 4", "url": "https://vidcore.io/movie/{tmdb}", "requires": "tmdb" },
-    { "name": "Server 5", "url": "https://vidup.to/movie/{tmdb}", "requires": "tmdb" },
-    { "name": "Server 6", "url": "https://vidrock.net/movie/{tmdb}", "requires": "tmdb" },
-    { "name": "Server 7", "url": "https://vidsrc.buzz/embed/movie/{tmdb}", "requires": "tmdb" },
-    { "name": "Server 8", "url": "https://vidsrc.sh/embed/movie/{tmdb}", "requires": "tmdb" },
-    { "name": "Server 9", "url": "https://vidzen.fun/movie/{tmdb}", "requires": "tmdb" },
-    { "name": "Server 10", "url": "https://autoembed.co/movie/tmdb/{tmdb}", "requires": "tmdb" },
-    { "name": "Server 11", "url": "https://vidapi.ru/embed/movie/{tmdb}", "requires": "tmdb" },
-    { "name": "Server 12", "url": "https://vidlink.pro/movie/{tmdb}", "requires": "tmdb" }
-  ],
-  "tv": [
-    { "name": "Server 1", "url": "https://vidnest.fun/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
-    { "name": "Server 2", "url": "https://vidfast.pro/tv/{imdb}/{season}/{episode}", "requires": "imdb" },
-    { "name": "Server 3", "url": "https://111movies.net/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
-    { "name": "Server 4", "url": "https://vidcore.io/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
-    { "name": "Server 5", "url": "https://vidup.to/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
-    { "name": "Server 6", "url": "https://vidrock.net/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
-    { "name": "Server 7", "url": "https://vidsrc.buzz/embed/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
-    { "name": "Server 8", "url": "https://vidsrc.sh/embed/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
-    { "name": "Server 9", "url": "https://vidzen.fun/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
-    { "name": "Server 10", "url": "https://autoembed.co/tv/tmdb/{tmdb}-{season}-{episode}", "requires": "tmdb" },
-    { "name": "Server 11", "url": "https://vidapi.ru/embed/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" },
-    { "name": "Server 12", "url": "https://vidlink.pro/tv/{tmdb}/{season}/{episode}", "requires": "tmdb" }
-  ],
-  "anime": [
-    { "name": "Anime 1 ({AUDIO})", "url": "https://vidnest.fun/anime/{anilist}/{episode}/{audio}", "requires": "anilist" },
-    { "name": "Anime 2 ({AUDIO})", "url": "https://vidlink.pro/anime/{mal}/{episode}/{audio}", "requires": "mal" },
-    { "name": "Anime 3 ({ALTAUDIO})", "url": "https://vidnest.fun/anime/{anilist}/{episode}/{altAudio}", "requires": "anilist" },
-    { "name": "Anime 4", "url": "https://embed.su/embed/anime/{mal}/{episode}", "requires": "mal" },
-    { "name": "Anime 5 ({ALTAUDIO})", "url": "https://vidlink.pro/anime/{mal}/{episode}/{altAudio}", "requires": "mal" },
-    { "name": "Server 6", "url": "https://vidnest.fun/tv/{tmdb}/{tvSeason}/{tvEpisode}", "requires": "tmdb" },
-    { "name": "Server 7", "url": "https://vidfast.pro/tv/{imdb}/{tvSeason}/{tvEpisode}", "requires": "imdb" },
-    { "name": "Server 8", "url": "https://111movies.net/tv/{tmdb}/{tvSeason}/{tvEpisode}", "requires": "tmdb" },
-    { "name": "Server 9", "url": "https://vidcore.io/tv/{tmdb}/{tvSeason}/{tvEpisode}", "requires": "tmdb" },
-    { "name": "Server 10", "url": "https://vidup.to/tv/{tmdb}/{tvSeason}/{tvEpisode}", "requires": "tmdb" }
-  ]
+    "version":  4,
+    "movies":  [
+                   {
+                       "requires":  "tmdb",
+                       "url":  "https://vidnest.fun/movie/{tmdb}",
+                       "name":  "Server 1"
+                   },
+                   {
+                       "requires":  "tmdb",
+                       "url":  "https://vixsrc.to/movie/{tmdb}",
+                       "name":  "Server 2"
+                   },
+                   {
+                       "requires":  "tmdb",
+                       "url":  "https://vidy.st/movie/{tmdb}",
+                       "name":  "Server 3"
+                   },
+                   {
+                       "requires":  "imdb",
+                       "url":  "https://vidfast.pro/movie/{imdb}",
+                       "name":  "Server 4"
+                   },
+                   {
+                       "requires":  "tmdb",
+                       "url":  "https://111movies.net/movie/{tmdb}",
+                       "name":  "Server 5"
+                   },
+                   {
+                       "requires":  "tmdb",
+                       "url":  "https://vidcore.io/movie/{tmdb}",
+                       "name":  "Server 6"
+                   },
+                   {
+                       "requires":  "tmdb",
+                       "url":  "https://vidup.to/movie/{tmdb}",
+                       "name":  "Server 7"
+                   },
+                   {
+                       "requires":  "tmdb",
+                       "url":  "https://vidrock.net/movie/{tmdb}",
+                       "name":  "Server 8"
+                   },
+                   {
+                       "requires":  "tmdb",
+                       "url":  "https://vidsrc.buzz/embed/movie/{tmdb}",
+                       "name":  "Server 9"
+                   },
+                   {
+                       "requires":  "tmdb",
+                       "url":  "https://vidsrc.sh/embed/movie/{tmdb}",
+                       "name":  "Server 10"
+                   },
+                   {
+                       "requires":  "tmdb",
+                       "url":  "https://vidzen.fun/movie/{tmdb}",
+                       "name":  "Server 11"
+                   },
+                   {
+                       "requires":  "tmdb",
+                       "url":  "https://autoembed.co/movie/tmdb/{tmdb}",
+                       "name":  "Server 12"
+                   },
+                   {
+                       "requires":  "tmdb",
+                       "url":  "https://vidapi.ru/embed/movie/{tmdb}",
+                       "name":  "Server 13"
+                   },
+                   {
+                       "requires":  "tmdb",
+                       "url":  "https://vidlink.pro/movie/{tmdb}",
+                       "name":  "Server 14"
+                   }
+               ],
+    "tv":  [
+               {
+                   "requires":  "tmdb",
+                   "url":  "https://vidnest.fun/tv/{tmdb}/{season}/{episode}",
+                   "name":  "Server 1"
+               },
+               {
+                   "requires":  "tmdb",
+                   "url":  "https://vixsrc.to/tv/{tmdb}/{season}/{episode}",
+                   "name":  "Server 2"
+               },
+               {
+                   "requires":  "tmdb",
+                   "url":  "https://vidy.st/tv/{tmdb}/{season}/{episode}",
+                   "name":  "Server 3"
+               },
+               {
+                   "requires":  "imdb",
+                   "url":  "https://vidfast.pro/tv/{imdb}/{season}/{episode}",
+                   "name":  "Server 4"
+               },
+               {
+                   "requires":  "tmdb",
+                   "url":  "https://111movies.net/tv/{tmdb}/{season}/{episode}",
+                   "name":  "Server 5"
+               },
+               {
+                   "requires":  "tmdb",
+                   "url":  "https://vidcore.io/tv/{tmdb}/{season}/{episode}",
+                   "name":  "Server 6"
+               },
+               {
+                   "requires":  "tmdb",
+                   "url":  "https://vidup.to/tv/{tmdb}/{season}/{episode}",
+                   "name":  "Server 7"
+               },
+               {
+                   "requires":  "tmdb",
+                   "url":  "https://vidrock.net/tv/{tmdb}/{season}/{episode}",
+                   "name":  "Server 8"
+               },
+               {
+                   "requires":  "tmdb",
+                   "url":  "https://vidsrc.buzz/embed/tv/{tmdb}/{season}/{episode}",
+                   "name":  "Server 9"
+               },
+               {
+                   "requires":  "tmdb",
+                   "url":  "https://vidsrc.sh/embed/tv/{tmdb}/{season}/{episode}",
+                   "name":  "Server 10"
+               },
+               {
+                   "requires":  "tmdb",
+                   "url":  "https://vidzen.fun/tv/{tmdb}/{season}/{episode}",
+                   "name":  "Server 11"
+               },
+               {
+                   "requires":  "tmdb",
+                   "url":  "https://autoembed.co/tv/tmdb/{tmdb}-{season}-{episode}",
+                   "name":  "Server 12"
+               },
+               {
+                   "requires":  "tmdb",
+                   "url":  "https://vidapi.ru/embed/tv/{tmdb}/{season}/{episode}",
+                   "name":  "Server 13"
+               },
+               {
+                   "requires":  "tmdb",
+                   "url":  "https://vidlink.pro/tv/{tmdb}/{season}/{episode}",
+                   "name":  "Server 14"
+               }
+           ],
+    "anime":  [
+                  {
+                      "name":  "Anime 1 ({AUDIO})",
+                      "url":  "https://vidnest.fun/anime/{anilist}/{episode}/{audio}",
+                      "requires":  "anilist"
+                  },
+                  {
+                      "name":  "Anime 2 ({AUDIO})",
+                      "url":  "https://vidlink.pro/anime/{mal}/{episode}/{audio}",
+                      "requires":  "mal"
+                  },
+                  {
+                      "name":  "Anime 3 ({ALTAUDIO})",
+                      "url":  "https://vidnest.fun/anime/{anilist}/{episode}/{altAudio}",
+                      "requires":  "anilist"
+                  },
+                  {
+                      "name":  "Anime 4",
+                      "url":  "https://embed.su/embed/anime/{mal}/{episode}",
+                      "requires":  "mal"
+                  },
+                  {
+                      "name":  "Anime 5 ({ALTAUDIO})",
+                      "url":  "https://vidlink.pro/anime/{mal}/{episode}/{altAudio}",
+                      "requires":  "mal"
+                  },
+                  {
+                      "name":  "Server 6",
+                      "url":  "https://vidnest.fun/tv/{tmdb}/{tvSeason}/{tvEpisode}",
+                      "requires":  "tmdb"
+                  },
+                  {
+                      "name":  "Server 7",
+                      "url":  "https://vidfast.pro/tv/{imdb}/{tvSeason}/{tvEpisode}",
+                      "requires":  "imdb"
+                  },
+                  {
+                      "name":  "Server 8",
+                      "url":  "https://111movies.net/tv/{tmdb}/{tvSeason}/{tvEpisode}",
+                      "requires":  "tmdb"
+                  },
+                  {
+                      "name":  "Server 9",
+                      "url":  "https://vidcore.io/tv/{tmdb}/{tvSeason}/{tvEpisode}",
+                      "requires":  "tmdb"
+                  },
+                  {
+                      "name":  "Server 10",
+                      "url":  "https://vidup.to/tv/{tmdb}/{tvSeason}/{tvEpisode}",
+                      "requires":  "tmdb"
+                  }
+              ]
 }
