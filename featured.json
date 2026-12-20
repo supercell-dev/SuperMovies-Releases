@@ -1,0 +1,14 @@
+﻿{
+  "version": 1,
+  "hero": { "type": "movie", "id": "tt21357150" },
+  "spotlightMovies": [
+    "tt21357150",
+    "tt31378509",
+    "tt22084616",
+    "tt33764258",
+    "tt34890576"
+  ],
+  "spotlightSeries": [
+    "tt18224594"
+  ]
+}
