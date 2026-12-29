@@ -1,5 +1,6 @@
 {
-  "version": 5,
+  "version": 6,
+  "discordClientId": "",
   "movies": [
     {
       "name": "Server 1",
@@ -13,8 +14,8 @@
     },
     {
       "name": "Server 3",
-      "url": "https://vidcore.io/movie/{tmdb}",
-      "requires": "tmdb"
+      "url": "https://vidcore.io/movie/{imdb}",
+      "requires": "imdb"
     },
     {
       "name": "Server 4",
@@ -33,8 +34,8 @@
     },
     {
       "name": "Server 7",
-      "url": "https://vidlink.pro/movie/{tmdb}",
-      "requires": "tmdb"
+      "url": "https://vidlink.pro/movie/{imdb}",
+      "requires": "imdb"
     },
     {
       "name": "Server 8",
